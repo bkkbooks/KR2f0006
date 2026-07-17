@@ -176,6 +176,7 @@ markers:
   - {type: line-break, offset: 459, content: '', id: KR2f0006_WYG_000-3a03}
   - {type: indent, offset: 468, content: 　　　　, id: KR2f0006_WYG_000-bkkind17}
   - {type: punctuation, offset: 473, content: (, id: KR2f0006_WYG_000-bkkpn1}
+  - {type: voice, offset: 473, length: 4, name: note, id: n1}
   - {type: punctuation, offset: 477, content: /, id: KR2f0006_WYG_000-bkkpn2}
   - {type: punctuation, offset: 477, content: ), id: KR2f0006_WYG_000-bkkpn3}
   - {type: 'kr:newline', offset: 477, content: '
@@ -301,6 +302,7 @@ markers:
   - {type: line-break, offset: 520, content: '', id: KR2f0006_WYG_000-4b01}
   - {type: indent, offset: 520, content: 　　, id: KR2f0006_WYG_000-bkkind39}
   - {type: punctuation, offset: 522, content: (, id: KR2f0006_WYG_000-bkkpn4}
+  - {type: voice, offset: 522, length: 3, name: note, id: n2}
   - {type: punctuation, offset: 525, content: /, id: KR2f0006_WYG_000-bkkpn5}
   - {type: punctuation, offset: 525, content: ), id: KR2f0006_WYG_000-bkkpn6}
   - {type: 'kr:newline', offset: 525, content: '
@@ -480,6 +482,7 @@ markers:
   - {type: line-break, offset: 617, content: '', id: KR2f0006_WYG_000-6b01}
   - {type: indent, offset: 617, content: 　　, id: KR2f0006_WYG_000-bkkind71}
   - {type: punctuation, offset: 619, content: (, id: KR2f0006_WYG_000-bkkpn7}
+  - {type: voice, offset: 619, length: 3, name: note, id: n3}
   - {type: punctuation, offset: 622, content: /, id: KR2f0006_WYG_000-bkkpn8}
   - {type: punctuation, offset: 622, content: ), id: KR2f0006_WYG_000-bkkpn9}
   - {type: 'kr:newline', offset: 622, content: '
@@ -586,6 +589,7 @@ markers:
   - {type: line-break, offset: 680, content: '', id: KR2f0006_WYG_000-7b04}
   - {type: indent, offset: 680, content: 　　　　, id: KR2f0006_WYG_000-bkkind90}
   - {type: punctuation, offset: 680, content: (, id: KR2f0006_WYG_000-bkkpn10}
+  - {type: voice, offset: 680, length: 1, name: note, id: n4}
   - {type: punctuation, offset: 681, content: /, id: KR2f0006_WYG_000-bkkpn11}
   - {type: punctuation, offset: 681, content: ), id: KR2f0006_WYG_000-bkkpn12}
   - {type: 'kr:newline', offset: 684, content: '
@@ -741,12 +745,15 @@ markers:
   - {type: line-break, offset: 965, content: '', id: KR2f0006_WYG_000-9a08}
   - {type: indent, offset: 965, content: 　　　　　　　, id: KR2f0006_WYG_000-bkkind118}
   - {type: punctuation, offset: 968, content: (, id: KR2f0006_WYG_000-bkkpn13}
+  - {type: voice, offset: 968, length: 1, name: note, id: n5}
   - {type: punctuation, offset: 969, content: /, id: KR2f0006_WYG_000-bkkpn14}
   - {type: punctuation, offset: 969, content: ), id: KR2f0006_WYG_000-bkkpn15}
   - {type: punctuation, offset: 971, content: (, id: KR2f0006_WYG_000-bkkpn16}
+  - {type: voice, offset: 971, length: 1, name: note, id: n6}
   - {type: punctuation, offset: 972, content: /, id: KR2f0006_WYG_000-bkkpn17}
   - {type: punctuation, offset: 972, content: ), id: KR2f0006_WYG_000-bkkpn18}
   - {type: punctuation, offset: 975, content: (, id: KR2f0006_WYG_000-bkkpn19}
+  - {type: voice, offset: 975, length: 1, name: note, id: n7}
   - {type: punctuation, offset: 976, content: /, id: KR2f0006_WYG_000-bkkpn20}
   - {type: punctuation, offset: 976, content: ), id: KR2f0006_WYG_000-bkkpn21}
   - {type: 'kr:newline', offset: 979, content: '
@@ -761,6 +768,7 @@ markers:
   - {type: indent, offset: 980, content: 　, id: KR2f0006_WYG_000-bkkind120}
   - {type: indent, offset: 981, content: 　, id: KR2f0006_WYG_000-bkkind121}
   - {type: punctuation, offset: 982, content: (, id: KR2f0006_WYG_000-bkkpn22}
+  - {type: voice, offset: 982, length: 1, name: note, id: n8}
   - {type: punctuation, offset: 983, content: /, id: KR2f0006_WYG_000-bkkpn23}
   - {type: punctuation, offset: 983, content: ), id: KR2f0006_WYG_000-bkkpn24}
   - {type: indent, offset: 984, content: 　, id: KR2f0006_WYG_000-bkkind122}
@@ -769,4 +777,4 @@ markers:
 
       ', id: KR2f0006_WYG_000-bkkkrnewl155}
   back: []
-hash: sha256:0b525a7dc13e2ee81b56a7ba50757f5110b2646c6df6c5dad79cebc805048adc
+hash: sha256:5001426116ea279943380f5c4a62d207d29da7f2f55b1e79e8d5a00e0f26a7ba
